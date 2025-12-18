@@ -1,0 +1,20 @@
+# Virtual environment
+.venv/
+venv/
+Project/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ML / native binaries
+*.dll
+*.so
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS rác
+.DS_Store
+Thumbs.db
