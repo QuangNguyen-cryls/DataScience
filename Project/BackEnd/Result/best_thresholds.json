@@ -1,0 +1,12 @@
+{
+  "Logistic Regression": 0.31743788765482,
+  "Logistic Regression (SMOTE)": 0.31596356928293123,
+  "Random Forest": 0.2887529884466679,
+  "Balanced Random Forest": 0.374849595329025,
+  "EasyEnsemble": 0.41368669287002724,
+  "Decision Tree": 0.175,
+  "HistGradientBoosting": 0.1899110680167902,
+  "XGBoost": 0.29722994565963745,
+  "KNN (k=15)": 0.5676304166751981,
+  "SVC": 0.20868762295307364
+}

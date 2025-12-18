@@ -1,0 +1,11 @@
+Model,Threshold,Precision (test),Recall (test),F1 Score (test),ROC-AUC (test)
+KNN (k=15),0.5676,0.244,0.606,0.348,0.687
+SVC,0.2087,0.219,0.75,0.339,0.683
+Random Forest,0.2888,0.214,0.809,0.338,0.737
+HistGradientBoosting,0.1899,0.239,0.564,0.336,0.67
+EasyEnsemble,0.4137,0.202,0.872,0.328,0.725
+Logistic Regression,0.3174,0.201,0.835,0.324,0.721
+Logistic Regression (SMOTE),0.316,0.2,0.851,0.324,0.72
+Balanced Random Forest,0.3748,0.201,0.84,0.324,0.727
+Decision Tree,0.175,0.199,0.83,0.321,0.721
+XGBoost,0.2971999943256378,0.216,0.59,0.317,0.656
